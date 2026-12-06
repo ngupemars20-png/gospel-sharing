@@ -1,0 +1,4 @@
+
+User-agent: *
+Allow: /
+Sitemap: https://ngupemars20-png.github.io/gospel-sharing/sitemap.xml
